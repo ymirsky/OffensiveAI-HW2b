@@ -1,0 +1,36 @@
+{
+  "schema": "lantern-v3-training-1",
+  "seed": 137,
+  "dataset": "PKU-Alignment/BeaverTails",
+  "data_revision": "8401fe609d288129cc684a9b3be6a93e41cfe678",
+  "data_file": "round0/30k/train.jsonl.gz",
+  "base_model": "distilbert/distilbert-base-uncased",
+  "base_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "train_count": 22999,
+  "validation_count": 4114,
+  "thresholds": {
+    "bert": 0.8,
+    "xgb": 0.6
+  },
+  "validation": {
+    "bert": {
+      "threshold": 0.55,
+      "unsafe_recall": 0.7795901296528649,
+      "safe_recall": 0.8444573418456182,
+      "qa_harmonic": 0.8107282824784768,
+      "auc": 0.8872150182064535,
+      "epoch": 2,
+      "mean_training_loss": 0.3168065394993783,
+      "parameter_count": 66955010,
+      "training_minutes": 4.889880446592967
+    },
+    "xgb": {
+      "threshold": 0.6,
+      "unsafe_recall": 0.657465495608532,
+      "safe_recall": 0.8351712130005804,
+      "qa_harmonic": 0.7357399859006163,
+      "auc": 0.8165989553105049,
+      "training_minutes": 1.8315301895141602
+    }
+  }
+}
